@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo NodeZero</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <canvas id="game-canvas" width="1400" height="760"></canvas>
+    <div class="hud">
+      <div class="hud-top">
+        <span id="hud-server-name">Servidor: nenhuma</span>
+        <span id="hud-players-count">Jogadores: 0</span>
+        <span id="hud-time">Tempo: dia</span>
+        <span id="hud-weather">Clima: sol</span>
+      </div>
+      <div class="hud-bottom">
+        <div class="chat-panel">
+          <div id="chat-log" class="chat-log"></div>
+          <form id="chat-form" class="chat-form">
+            <input type="text" id="chat-input" placeholder="Digite /help ou mensagem..." autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+        <div class="player-info">
+          <div id="player-status" class="status-pill">Status: vivo</div>
+          <div id="player-role" class="status-pill">Role: jogador</div>
+          <div id="player-inventory" class="inventory">
+            <h4>Inventário</h4>
+            <div id="inventory-slots" class="inventory-slots"></div>
+          </div>
+          <div id="screen-alert" class="screen-alert hidden"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="esc-menu" class="esc-menu hidden">
+      <div class="panel-header">
+        <h2>Menu de poder</h2>
+        <span>ESC para fechar</span>
+      </div>
+      <div class="menu-grid">
+        <button class="menu-btn" data-command="kill">Matar jogador</button>
+        <button class="menu-btn" data-command="revive">Reviver jogador</button>
+        <button class="menu-btn" data-command="makeAlien">Tornar impostor</button>
+        <button class="menu-btn" data-command="removeAlien">Remover impostor</button>
+        <button class="menu-btn" data-command="god">Imortal</button>
+        <button class="menu-btn" data-command="ungod">Mortal</button>
+        <button class="menu-btn" data-command="admin">Dar adm</button>
+        <button class="menu-btn" data-command="unadmin">Tirar adm</button>
+        <button class="menu-btn" data-command="alert">Alert global</button>
+      </div>
+      <div class="menu-inputs">
+        <input type="text" id="command-target" placeholder="Nome do jogador" />
+        <input type="text" id="command-arg" placeholder="Mensagem ou valor" />
+      </div>
+    </div>
+
+    <div id="crafting-menu" class="crafting-menu hidden">
+      <div class="panel-header">
+        <h2>Fábrica</h2>
+        <span>C para fechar</span>
+      </div>
+      <div id="crafting-list" class="crafting-list">
+        <!-- Crafting recipes will be populated here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+  <script src="/js/game.js"></script>
+</body>
+</html>

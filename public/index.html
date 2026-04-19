@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NodeZero | Estúdio de jogos multiplayer</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="/assets/logo.svg" alt="NodeZero logo" class="logo" />
+        <div>
+          <strong>NodeZero</strong>
+          <span>Multiplayer Game Studio</span>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#features">Recursos</a>
+        <a href="#editor">Editor</a>
+        <a href="#community">Comunidade</a>
+        <a href="#page-login" class="btn btn-secondary nav-btn">Entrar</a>
+      </nav>
+    </header>
+
+    <div id="landing-page">
+      <main class="landing-hero" id="launch">
+        <div class="hero-copy">
+        <span class="eyebrow">Crie. Jogue. Compartilhe.</span>
+        <h1>Construa jogos multiplayer com editor visual no estilo modd.io.</h1>
+        <p>NodeZero é a plataforma completa para criar jogos colaborativos, hospedar servidores e montar mundos multiplayer com ferramentas modernas e edição em tempo real.</p>
+        <div class="hero-actions">
+          <a href="#page-login" class="btn btn-primary">Começar agora</a>
+          <a href="#features" class="btn btn-tertiary">Ver recursos</a>
+        </div>
+        <div class="hero-badges">
+          <span>Editor ao vivo</span>
+          <span>Servidor com senha</span>
+          <span>Admin poderoso</span>
+          <span>Mockup estilo modd.io</span>
+        </div>
+      </div>
+
+      <aside id="page-login" class="hero-signup">
+        <div class="signup-card">
+          <div class="card-header">Acesso rápido</div>
+          <p>Entre com seu nome e senha para abrir servidores, editar mapas e jogar com sua equipe.</p>
+          <form id="login-form">
+            <label>Nome</label>
+            <input type="text" id="login-name" autocomplete="username" required />
+            <label>Senha</label>
+            <input type="password" id="login-password" autocomplete="current-password" required />
+            <button type="submit" class="btn btn-primary">Entrar / Registrar</button>
+          </form>
+          <p class="small-note">Sem e-mail, sem complicação — pronto para criar.</p>
+        </div>
+      </aside>
+    </main>
+
+    <section class="feature-grid" id="features">
+      <article class="feature-card">
+        <h3>Editor visual poderoso</h3>
+        <p>Plante mapas, sprites, NPCs e efeitos em um estúdio colaborativo inspirado em modd.io.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Multiplayer em tempo real</h3>
+        <p>Hospede salas, convide amigos e jogue com física, clima e eventos dinâmicos.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Admin e moderação</h3>
+        <p>Comandos avançados, controle total de jogadores, roles e atualizações de servidor.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Inventário e crafting</h3>
+        <p>Sistema de itens, receitas e recompensas para gameplay rico e emergente.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Clima e ambiente</h3>
+        <p>Chuva, neve, tempestade e ciclo dia/noite com efeitos visuais integrados.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Conquistas & progressão</h3>
+        <p>Eventos, triggers e desafios para aumentar engajamento e replay.</p>
+      </article>
+    </section>
+
+    <section class="visual-block">
+      <div class="visual-copy">
+        <h2>Uma experiência completa para criadores.</h2>
+        <p>NodeZero entrega um fluxo de criação simples com renderização ao vivo, conexão em multiplayer e controle criativo total. Ideal para jogos indie, jam sessions e protótipos imersivos.</p>
+        <ul>
+          <li>Editor 2D colaborativo</li>
+          <li>Layouts de servidor fáceis</li>
+          <li>Salas privadas e públicas</li>
+          <li>Ferramentas de moderação em tempo real</li>
+        </ul>
+      </div>
+      <div class="visual-preview">
+        <div class="screen">
+          <div class="screen-topbar">NodeZero - Editor</div>
+          <div class="screen-content">
+            <div class="screen-panel screen-panel-left"></div>
+            <div class="screen-panel screen-panel-center"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor-section" id="editor">
+      <div class="section-header">
+        <span class="eyebrow">Editor</span>
+        <h2>Construa mundos como em modd.io</h2>
+      </div>
+      <div class="editor-features">
+        <div>
+          <h4>Fluxo rápido</h4>
+          <p>Crie cenas e publique em segundos com ferramentas de arrastar e soltar.</p>
+        </div>
+        <div>
+          <h4>Assets flexíveis</h4>
+          <p>Gerencie sprites, objetos e entidades de forma contextualizada.</p>
+        </div>
+        <div>
+          <h4>Controle colaborativo</h4>
+          <p>Trabalhe com outros jogadores em tempo real usando servidores compartilhados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-section" id="community">
+      <div class="section-header">
+        <span class="eyebrow">Comunidade</span>
+        <h2>Compartilhe experiências, jogue com amigos</h2>
+      </div>
+      <div class="community-cards">
+        <article>
+          <h4>Servidores públicos</h4>
+          <p>Encontre e participe de servidores prontos ou crie sua própria sala privada.</p>
+        </article>
+        <article>
+          <h4>Favoritos e moderadores</h4>
+          <p>Marque servidores e mantenha controle com roles e comandos administrativos.</p>
+        </article>
+        <article>
+          <h4>Replays & eventos</h4>
+          <p>Use gatilhos de tempo, clima e NPCs para criar eventos únicos em cada partida.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>NodeZero © 2026. Plataforma de criação multiplayer com editor em tempo real.</div>
+      <div>Desenvolvido para criadores, streamers e jogadores que desejam construir juntos.</div>
+    </footer>
+    </div>
+
+    <section class="page hidden" id="page-dashboard">
+      <section class="panel card dashboard-panel">
+        <div class="dashboard-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Seus servidores e mundos em NodeZero</p>
+          </div>
+          <div class="dashboard-actions">
+            <button id="btn-open-editor" class="btn btn-secondary">Abrir Editor</button>
+            <button id="btn-logout" class="btn btn-danger">Sair</button>
+          </div>
+        </div>
+
+        <div class="dashboard-row">
+          <div class="dashboard-card">
+            <h2>Servidores públicos</h2>
+            <div class="server-browser-tabs">
+              <button class="tab-btn active" data-tab="all">Todos</button>
+              <button class="tab-btn" data-tab="favorites">Favoritos</button>
+            </div>
+            <div id="server-list" class="server-list"></div>
+          </div>
+          <div class="dashboard-card">
+            <h2>Criar servidor</h2>
+            <form id="create-server-form">
+              <label>Nome do servidor</label>
+              <input type="text" id="server-name" required />
+              <label>Descrição</label>
+              <textarea id="server-description"></textarea>
+              <label>Máximo de jogadores</label>
+              <input type="number" id="server-max" min="2" max="64" value="16" />
+              <label>Servidor público</label>
+              <select id="server-public"><option value="true" selected>Sim</option><option value="false">Não</option></select>
+              <label>Senha opcional</label>
+              <input type="text" id="server-password" />
+              <button type="submit" class="btn btn-primary">Criar servidor</button>
+            </form>
+          </div>
+        </div>
+        <div class="dashboard-row">
+          <div class="dashboard-card">
+            <h2>Configurações da conta</h2>
+            <p>Nome atual: <strong id="profile-name-display"></strong></p>
+            <p>ID: <span id="profile-id-display"></span></p>
+            <form id="update-username-form">
+              <label>Novo nome</label>
+              <input type="text" id="new-username" placeholder="Digite seu novo nome" required />
+              <button type="submit" class="btn btn-secondary">Atualizar nome</button>
+            </form>
+            <p class="note">Nomes são únicos e apenas um usuário pode usar cada nome. Seu nome pode ser alterado a qualquer momento.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

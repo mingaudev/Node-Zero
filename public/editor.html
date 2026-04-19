@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor NodeZero</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="editor-shell">
+    <header class="editor-topbar">
+      <div class="brand">
+        <img src="/assets/logo.svg" alt="NodeZero" class="logo" />
+        <div>
+          <strong>Editor NodeZero</strong>
+          <span>Desenhe, anime, crie mapas e publique seu mundo.</span>
+        </div>
+      </div>
+      <div class="editor-actions">
+        <button id="btn-save-world" class="btn btn-primary">Salvar mundo</button>
+        <button id="btn-test-world" class="btn btn-secondary">Testar</button>
+        <button id="btn-publish-world" class="btn btn-tertiary">Publicar</button>
+        <button id="btn-back-dashboard" class="btn btn-danger">Voltar</button>
+      </div>
+    </header>
+
+    <section class="editor-body">
+      <aside class="editor-panel left-panel">
+        <div class="panel-block">
+          <h3>Sprits & Assets</h3>
+          <input type="file" id="sprite-upload" accept="image/*" />
+          <button id="btn-new-sprite" class="btn btn-secondary">Novo sprite</button>
+          <div id="sprite-list" class="asset-list"></div>
+        </div>
+        <div class="panel-block">
+          <h3>Mapas</h3>
+          <button id="btn-add-map" class="btn btn-secondary">Adicionar mapa</button>
+          <div id="map-list" class="asset-list"></div>
+        </div>
+      </aside>
+
+      <main class="editor-canvas-area">
+        <div class="editor-toolbar">
+          <button id="tool-select" class="tool-btn active">Selecionar</button>
+          <button id="tool-draw" class="tool-btn">Desenhar</button>
+          <button id="tool-erase" class="tool-btn">Borracha</button>
+          <button id="tool-collider" class="tool-btn">Colisor</button>
+          <button id="tool-animate" class="tool-btn">Animação</button>
+          <button id="tool-grid" class="tool-btn">Grade</button>
+          <button id="tool-snap" class="tool-btn">Snap</button>
+        </div>
+        <div class="editor-canvas-wrap">
+          <canvas id="editor-canvas" width="1280" height="720"></canvas>
+          <div class="editor-overlay">Pressione Ctrl+C / Ctrl+V para duplicar sprites.</div>
+        </div>
+      </main>
+
+      <aside class="editor-panel right-panel">
+        <div class="panel-block">
+          <h3>Propriedades</h3>
+          <div class="property-field"><label>Nome</label><input type="text" id="prop-name" /></div>
+          <div class="property-field"><label>X</label><input type="number" id="prop-x" /></div>
+          <div class="property-field"><label>Y</label><input type="number" id="prop-y" /></div>
+          <div class="property-field"><label>Largura</label><input type="number" id="prop-w" /></div>
+          <div class="property-field"><label>Altura</label><input type="number" id="prop-h" /></div>
+          <div class="property-field"><label>Cor</label><input type="color" id="prop-color" value="#ffffff" /></div>
+          <div class="property-field"><label>Opacidade</label><input type="range" id="prop-alpha" min="0" max="1" step="0.05" value="1" /></div>
+          <div class="property-field"><label>Tipo de colisão</label><select id="prop-collider"><option value="none">Nenhuma</option><option value="box">Box</option><option value="circle">Circle</option><option value="polygon">Polygon</option></select></div>
+          <div class="property-field"><label>Fisica</label><select id="prop-physics"><option value="static">Estático</option><option value="dynamic">Dinâmico</option><option value="sensor">Sensor</option></select></div>
+          <button id="btn-delete-object" class="btn btn-danger">Excluir</button>
+        </div>
+        <div class="panel-block">
+          <h3>Propriedades do Mapa</h3>
+          <div class="property-field"><label>Nome do Mapa</label><input type="text" id="map-name" /></div>
+          <div class="property-field"><label>Largura</label><input type="number" id="map-width" /></div>
+          <div class="property-field"><label>Altura</label><input type="number" id="map-height" /></div>
+          <div class="property-field"><label>Fundo</label><input type="color" id="map-background" /></div>
+          <div class="property-field"><label>Gravidade</label><input type="number" id="map-gravity" step="0.1" /></div>
+          <button id="btn-update-map" class="btn btn-secondary">Atualizar Mapa</button>
+        </div>
+        <div class="panel-block">
+          <h3>Animações</h3>
+          <button id="btn-new-animation" class="btn btn-secondary">Nova animação</button>
+          <div id="animation-list" class="asset-list"></div>
+        </div>
+      </aside>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+  <script src="/js/editor.js"></script>
+</body>
+</html>
